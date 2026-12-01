@@ -120,7 +120,7 @@ Com a aproximação dos prazos finais de 2026, as empresas estabelecidas em Blum
 2.  **Saneamento de Cadastros de CFOP:** Revise as tabelas de parametrização fiscal de entradas e saídas. Certifique-se de que as operações de retorno por recusa de mercadoria estão direcionadas para os CFOPs 1.949 e 2.949 em vez de CFOPs de devolução comum de compras, quando aplicável.
 3.  **Alinhamento com a Equipe de Logística:** Para empresas que possuem frota própria ou contratam transportadores de terceiros, realize treinamentos internos focados no Ajuste SINIEF nº 36/2026, garantindo que o encerramento do MDF-e seja efetuado rigorosamente na entrega física da mercadoria.
 4.  **Revisão Preventiva dos XMLs:** Institua rotinas de auditoria digital dos arquivos XML das notas emitidas e recebidas. O cruzamento preventivo desses dados contábeis identifica falhas de escrituração antes que elas sejam transmitidas à SEFAZ/SC.
-5.  **Suporte de Contabilidade Especializada:** A complexidade da legislação tributária de Santa Catarina exige o suporte de um [contador](/contabilidade-para-empresas) experiente que compreenda as nuances dos benefícios fiscais catarinenses (como os TTDs) e as particularidades da substituição tributária estadual.
+5.  **Suporte de Contabilidade Especializada:** A complexidade da legislação tributária de Santa Catarina exige o suporte de um [contador](/contabilidade-para-empresas) experiente que compreenda as regras de emissão fiscal, CFOPs e as particularidades da substituição tributária estadual.
 
 ---
 
