@@ -8,6 +8,11 @@ import path from 'path';
 export default defineConfig({
   output: 'static',
   site: 'https://www.jmfcontabilidade.com.br/',
+  redirects: {
+    // Páginas de segmento removidas: preservar links externos e evitar 404
+    '/contabilidade-para-transportadoras': '/segmentos',
+    '/contabilidade-para-importacao-sc': '/segmentos',
+  },
   build: { inlineStylesheets: 'always' },
   integrations: [
     sitemap({
