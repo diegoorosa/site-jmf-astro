@@ -103,7 +103,7 @@ const faqSchema = JSON.stringify({
     { "@type": "Question", "name": "Quais documentos preciso para abrir empresa em SC?", "acceptedAnswer": { "@type": "Answer", "text": "Documentos básicos: RG e CPF dos sócios, comprovante de endereço residencial dos sócios, comprovante de endereço comercial (IPTU ou contrato de locação), definição de CNAE(s), capital social e natureza jurídica. Para atividades reguladas, podem ser necessários documentos adicionais (ex: ART para engenharia, CRF para farmácia)." } },
     { "@type": "Question", "name": "Preciso morar em Santa Catarina para abrir empresa lá?", "acceptedAnswer": { "@type": "Answer", "text": "Não. O sócio não precisa residir em SC. O endereço comercial (sede) deve estar no estado, mas o processo pode ser feito 100% remotamente via Portal Empresa Fácil e sistemas da JUCESC. A JMF cuida de tudo digitalmente." } },
     { "@type": "Question", "name": "Qual o custo para abrir empresa em Santa Catarina?", "acceptedAnswer": { "@type": "Answer", "text": "Custos aproximados 2026: taxas JUCESC (R$ 150–300), taxas de alvará municipal (variam por cidade e atividade, R$ 120–1.200), certificado digital A1 (R$ 180–250/ano), honorários contábeis. A JMF oferece pacote completo com transparência total — solicite orçamento sem compromisso." } },
-    { "@type": "Question", "name": "Quais regimes tributários posso escolher em SC?", "acceptedAnswer": { "@type": "Answer", "text": "Simples Nacional (até R$ 4,8mi/ano), Lucro Presumido, Lucro Real. A escolha depende do faturamento, atividade (CNAE), folha de pagamento (Fator R) e planejamento tributário. SC tem incentivos estaduais (PRODEC, TTD) que podem beneficiar indústrias no Lucro Presumido." } },
+    { "@type": "Question", "name": "Quais regimes tributários posso escolher em SC?", "acceptedAnswer": { "@type": "Answer", "text": "Os regimes mais adotados na abertura são o Simples Nacional (até R$ 4,8 milhões/ano) e o Lucro Presumido. A escolha depende do faturamento previsto, atividade (CNAE) e folha de pagamento (Fator R). A JMF Contabilidade analisa o melhor enquadramento entre Simples Nacional e Lucro Presumido antes de registrar o CNPJ." } },
     { "@type": "Question", "name": "Como funciona a abertura de empresa 100% digital em SC?", "acceptedAnswer": { "@type": "Answer", "text": "1) Assinatura digital do contrato social via certificado digital ou gov.br; 2) Registro na JUCESC via sistema integrado; 3) CNPJ automático na Receita Federal; 4) Inscrição Estadual via SEF/SC; 5) Alvará via Portal Empresa Fácil da prefeitura. A JMF opera todo o fluxo remotamente." } }
   ]
 });
@@ -283,9 +283,9 @@ const serviceSchema = {
       </div>
 
       <div class="bg-white border-2 border-slate-200 rounded-xl p-6">
-        <h3 class="text-xl font-bold text-slate-900 mb-3">Incentivos Fiscais Estaduais</h3>
+        <h3 class="text-xl font-bold text-slate-900 mb-3">Fator R no Simples Nacional</h3>
         <p class="text-slate-600 leading-relaxed">
-          PRODEC (diferimento de ICMS), TTD 489/1997 (benefícios para novos empreendimentos industriais), e regimes especiais por município. Podem reduzir significativamente a carga tributária.
+          Empresas de serviços (como TI, saúde, engenharia e consultoria) podem reduzir a alíquota inicial de 15,5% para 6% no Simples Nacional mantendo a folha e o pró-labore a partir de 28% do faturamento.
         </p>
       </div>
 
@@ -333,7 +333,7 @@ const serviceSchema = {
       </div>
     </div>
 
-    <p class="mt-6 text-slate-600"><strong>Atividades reguladas</strong> (engenharia, saúde, farmácia, contabilidade, advocacia, transporte, alimentos) exigem documentos adicionais: ART, CRF, CRM, OAB, licenças específicas. A JMF orienta caso a caso.</p>
+    <p class="mt-6 text-slate-600"><strong>Atividades reguladas</strong> (engenharia, saúde, farmácia, contabilidade, advocacia, alimentos) exigem documentos adicionais: ART, CRF, CRM, OAB e licenças sanitárias. A JMF orienta caso a caso.</p>
   </div>
 </section>
 
