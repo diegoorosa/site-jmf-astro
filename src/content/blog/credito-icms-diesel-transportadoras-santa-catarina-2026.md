@@ -7,6 +7,12 @@ image: "/assets/images/blog-credito-icms-diesel-transportadoras.webp"
 imageAlt: "Caminhão em posto de combustível — crédito de ICMS do diesel para transportadoras catarinenses"
 ---
 
+<div class="bg-slate-100 border-l-4 border-slate-500 p-5 my-6 rounded-r-xl text-sm">
+
+**Aviso Informativo:** Este artigo possui caráter estritamente educativo sobre a legislação tributária de Santa Catarina. **A JMF Contabilidade não presta serviços de contabilidade para transportadoras, operadores logísticos ou empresas enquadradas no regime do Lucro Real.** Nossa atuação é dedicada exclusivamente à contabilidade mensal recorrente para prestadores de serviços, comércio e pequenas empresas no Simples Nacional e Lucro Presumido.
+
+</div>
+
 Transportadoras catarinenses que operam com frota própria — seja no transporte rodoviário de cargas gerais, granéis, frigorificados ou contêineres nos portos de Itajaí e Navegantes — têm um dos maiores custos operacionais concentrados no **diesel S10, ARLA 32, pneus e peças de reposição**. O que muitas não sabem é que o **ICMS pago nessas aquisições pode ser recuperado integralmente como crédito**, desde que a operação esteja no regime correto e a documentação atenda aos requisitos da SEF/SC.
 
 Este guia explica **como funciona a apropriação de crédito de ICMS na compra de combustível e insumos em Santa Catarina**, a **escolha entre Crédito Presumido 20% (Convênio 106/96) e Crédito Efetivo direto**, os **requisitos documentais rigorosos** (NF-e com placa, conciliação CT-e), e uma **tabela comparativa com exemplo numérico para frotas de 5 a 10 caminhões**.
@@ -84,7 +90,7 @@ Toda NF-e de aquisição de **diesel, ARLA, pneus, lubrificantes, peças** deve 
 
 > **Exemplo de preenchimento correto:**
 > ```
-> ABASTECIMENTO VEÍCULO PLACA MERCOSUL: ABC1D23 — DISEL S10 — KM ATUAL: 485.320
+> ABASTECIMENTO VEÍCULO PLACA MERCOSUL: ABC1D23 — DIESEL S10 — KM ATUAL: 485.320
 > COMPRA PNEUS RECAPADOS — VEÍCULO PLACA: XYZ9K87 — EIXO TRASEIRO DIREITO
 > ```
 
@@ -104,13 +110,13 @@ A SEF/SC cruza três bases de dados:
 | **CT-e emitidos (saídas)** | Fretes realizados por cada veículo (placa no CT-e) |
 | **Quilometragem / Rota** | Km rodado informado no MDF-e / hodômetro / rastreador |
 
-**Regra prática da JMF:** Para cada veículo da frota, todo mês:
+**Regra prática de controle:** Para cada veículo da frota, todo mês:
 1. Some **litros de diesel/ARLA comprados** (NF-e com placa)
 2. Some **km rodados** (MDF-e / hodômetro / telemetria)
 3. Calcule **consumo médio (km/L)** — se fugir do padrão do veículo (ex: 2,8 a 3,5 km/L para carreta bitrem), **investigue** (vazamento, desvio, erro de lançamento)
 4. Confira se **todo CT-e tem correspondência** com insumos consumidos naquela rota
 
-> **Automação:** A JMF parametriza o ERP/TMS para fazer essa conciliação **automaticamente** — alerta de divergência > 10% dispara revisão antes do fechamento fiscal.
+> **Automação:** Com a parametrização adequada do ERP/TMS, essa conciliação pode ser feita de forma automatizada, gerando alertas de divergência acima de 10% antes do fechamento fiscal.
 
 ---
 
@@ -177,20 +183,18 @@ A SEF/SC cruza três bases de dados:
 
 ---
 
-## 5. Checklist de Implementação (O que a JMF Faz Para Você)
+## 5. Checklist de Conformidade Fiscal para Transportadoras
 
-- [ ] **Diagnóstico de regime:** simulação Simples vs Lucro Presumido vs Lucro Real com 12 meses de dados reais da frota
+- [ ] **Estudo de enquadramento:** simulação comparativa entre Simples Nacional, Lucro Presumido e Lucro Real com 12 meses de dados reais da frota
 - [ ] **Parametrização fiscal do ERP/TMS:**
   - CFOP de frete: 5.932/6.932 (normal), 5.353/6.353 (redespacho), 5.202/6.202 (subcontratação)
   - CST ICMS: 60 (Simples), 20/41 (Lucro Presumido), 10/90 (Lucro Real)
   - NCMs: diesel (2710.19.21), ARLA (3824.99.99), pneus (4011/4012), peças (diversas)
 - [ ] **Configuração de NF-e de entrada:** campo `infCpl` obrigatório com placa do veículo (regra de validação no ERP)
-- [ ] **Conciliação automatizada:** NF-e entrada (insumos) × CT-e saída × km rodado (MDF-e/telemetria) — alerta de divergência > 10%
-- [ ] **Geração automática:** CT-e, MDF-e, CIOT (pagamento TAC/EPP), RNTRC/ANTT (cadastro e renovação)
-- [ ] **Escrituração mensal:** EFD-ICMS/IPI (Bloco K/K200 para frota), EFD-Contribuições, DCTFWeb, GIA-ST se aplicável
-- [ ] **Incentivos portuários (se opera Itajaí/Navegantes):** pleito TTD 409/410 (ICMS diferido importação peças), drawback, RECOF
-- [ ] **Depreciação acelerada frota:** laudo vida útil técnica caminhões/implementos → taxa dobrada IRPJ/CSLL (Lucro Real)
-- [ ] **Relatórios gerenciais mensais:** custo por km, consumo por veículo, rentabilidade por rota/cliente, Fator R (se Simples)
+- [ ] **Conciliação mensal:** NF-e entrada (insumos) × CT-e saída × km rodado (MDF-e/telemetria)
+- [ ] **Obrigações operacionais:** emissão regular de CT-e, MDF-e, CIOT (pagamento TAC/EPP) e renovação de RNTRC/ANTT
+- [ ] **Escrituração fiscal:** entrega mensal de EFD-ICMS/IPI, EFD-Contribuições, DCTFWeb e GIA-ST quando aplicável
+- [ ] **Controle patrimonial da frota:** registro correto do ativo imobilizado e critérios de depreciação conforme o regime tributário
 
 ---
 
@@ -206,25 +210,13 @@ A SEF/SC cruza três bases de dados:
 
 ---
 
-## 7. Por Que a JMF para Sua Transportadora
+<div class="bg-slate-100 border-l-4 border-slate-500 p-6 my-8 rounded-r-xl">
 
-- **35+ anos** atendendo transportadoras, frotas próprias da indústria e operadores logísticos no Vale do Itajaí e litoral norte de SC
-- **Especialização comprovada** em crédito ICMS diesel/ARLA/pneus, CT-e/MDF-e/CIOT, RNTRC/ANTT, regimes aduaneiros portuários (Itajaí/Navegantes)
-- **Automação fiscal:** conciliação NF-e × CT-e × telemetria via ERP — fecha fiscal no dia 5 útil
-- **Simulação quantitativa antes de decidir:** mostramos o número real (não "achismo") de qual regime compensa para **sua frota, suas rotas, seu consumo**
-- **Atendimento em Blumenau, Itajaí, Navegantes, Joinville, Balneário Camboriú, Brusque, Gaspar, Indaial, Timbó, Pomerode** — presencial ou 100% digital
+**Conclusão**
 
----
+A apropriação correta do crédito de ICMS sobre insumos ou do crédito presumido de 20% exige rigor documental (especialmente a identificação da placa do veículo nas notas de abastecimento) e alinhamento constante entre a operação da frota e a escrita fiscal.
 
-<div class="bg-[#fef3c7] border-l-4 border-[#f59e0b] p-6 my-8 rounded-r-xl">
-
-**Sua transportadora ainda não recupera o ICMS do diesel, ARLA e pneus — ou está no regime errado?**
-
-Vamos fazer a conta com os números da **sua frota**. Simulação gratuita, sem compromisso.
-
-**[Fale com um especialista em contabilidade para transportadoras no WhatsApp](https://wa.me/554733265123?text=Ol%C3%A1%2C%20quero%20entender%20o%20cr%C3%A9dito%20de%20ICMS%20do%20diesel%20para%20minha%20transportadora%20em%20SC.)**
-
-**[Conheça nossa página completa: Contabilidade para Transportadoras e Logística](/contabilidade-para-transportadoras)**
+Como a **JMF Contabilidade** atua exclusivamente com assessoria contábil recorrente para empresas de serviços, comércio e pequenas empresas no Simples Nacional e Lucro Presumido, recomendamos que transportadoras busquem um escritório contábil especializado no setor de transporte rodoviário de cargas e Lucro Real para conduzir essa apuração.
 
 </div>
 
@@ -238,16 +230,5 @@ Vamos fazer a conta com os números da **sua frota**. Simulação gratuita, sem 
 - **Ajuste SINIEF 09/2007** — CT-e (Conhecimento de Transporte Eletrônico)
 - **Ajuste SINIEF 21/2010** — MDF-e (Manifesto Eletrônico de Documentos Fiscais)
 - **Resolução ANTT nº 5.874/2020** — RNTRC: cadastro, renovação, inclusão/exclusão de veículos, fiscalização
-- **IN SEF/SC nº 12/2024** — Regimes especiais de ICMS em Santa Catarina (inclui transportadoras)
+- **IN SEF/SC nº 12/2024** — Regimes especiais de ICMS em Santa Catarina
 - **Lei Complementar nº 87/1996 (Lei Kandir)** — Art. 3º, § 2º: princípio da não cumulatividade do ICMS
-
----
-
-## Próximos Passos
-
-1. **Simule sua economia real:** [Simulador de Regime Tributário para Transportadoras](/simulador-regime-tributario)
-2. **Leia também:** [CT-e e MDF-e: Como Evitar Multas e Manter a Frota Regular](/contabilidade-para-transportadoras)
-3. **Leia também:** [Simples Nacional vs Lucro Real para Transportadora: Qual Compensa?](/contabilidade-para-transportadoras)
-4. **Agende seu diagnóstico gratuito:** [WhatsApp (47) 3326-5123](https://wa.me/554733265123?text=Ol%C3%A1%2C%20quero%20um%20diagn%C3%B3stico%20tribut%C3%A1rio%20gratuito%20para%20minha%20transportadora.)
-
----
