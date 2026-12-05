@@ -1,13 +1,13 @@
 ---
 title: "Equiparação Hospitalar em SC: Guia Completo Tema 328"
-description: "Reduza até 60% dos impostos federais da sua clínica médica em SC: requisitos da Lei 9.249/95, Tema 328 do STJ, alvará da Anvisa RDC 50 e Lucro Presumido."
+description: "A equiparação hospitalar pode reduzir a base de presunção do IRPJ (32%→8%) e da CSLL (32%→12%) para clínicas que cumprem os requisitos do Tema 328/STJ — a economia depende do faturamento e da estrutura. Simule seu caso."
 pubDate: 2026-08-28
 author: "Diego Rosa, CRC SC-035810/O"
 image: "/assets/images/blog-equiparacao-hospitalar.webp"
 imageAlt: "Clínica médica com estrutura de procedimentos — equiparação hospitalar reduz base de presunção do IRPJ e CSLL"
 ---
 
-A **Equiparação Hospitalar** é a estratégia tributária mais poderosa para clínicas médicas, odontológicas e de procedimentos que atuam em **Lucro Presumido**. Com base na **Lei nº 9.249/1995 (Art. 15, §1º)** e consolidada pelo **STJ no Tema 328**, permite reduzir a base de presunção do **IRPJ de 32% para 8%** e da **CSLL de 32% para 12%** — uma economia que pode ultrapassar **60% dos impostos federais** da empresa.
+A **Equiparação Hospitalar** é a estratégia tributária mais poderosa para clínicas médicas, odontológicas e de procedimentos que atuam em **Lucro Presumido**. Com base na **Lei nº 9.249/1995 (Art. 15, §1º)** e consolidada pelo **STJ no Tema 328**, permite reduzir a base de presunção do **IRPJ de 32% para 8%** e da **CSLL de 32% para 12%** — uma redução relevante na base de presunção, que pode diminuir o IRPJ e a CSLL devidos, conforme o faturamento e a estrutura da clínica.
 
 Este guia explica os requisitos, a segurança jurídica, os riscos de implementação incorreta e mostra os números reais.
 
@@ -22,7 +22,7 @@ A **Lei nº 9.249/1995, Art. 15, §1º** estabelece que as **pessoas jurídicas 
 | **IRPJ** | 32% da receita bruta | **8%** da receita bruta | **75%** |
 | **CSLL** | 32% da receita bruta | **12%** da receita bruta | **62,5%** |
 
-> **Resultado prático:** em uma clínica faturando **R$ 100 mil/mês (R$ 1,2 milhão/ano)**, a economia anual de IRPJ + CSLL é de aproximadamente **R$ 192.000,00**.
+> **Resultado prático (exemplo):** em uma clínica faturando **R$ 100 mil/mês (R$ 1,2 milhão/ano)**, no Lucro Presumido e cumprindo os requisitos, a economia anual de IRPJ + CSLL neste exemplo é de aproximadamente **R$ 79.200,00** — o valor real depende do faturamento e da estrutura de cada clínica.
 
 ---
 
@@ -98,21 +98,22 @@ O alvará municipal (Vigilância Sanitária) deve autorizar explicitamente:
 |------|-------------------------------|-------------------------------|----------|
 | **Receita bruta anual** | R$ 1.200.000 | R$ 1.200.000 | — |
 | **Base IRPJ (32% → 8%)** | R$ 384.000 | R$ 96.000 | R$ 288.000 |
-| **IRPJ (15% + 10% adi)** | R$ 96.000 | R$ 24.000 | **R$ 72.000** |
+| **IRPJ (15% + adicional de 10%*)** | R$ 72.000 | R$ 14.400 | **R$ 57.600** |
 | **Base CSLL (32% → 12%)** | R$ 384.000 | R$ 144.000 | R$ 240.000 |
 | **CSLL (9%)** | R$ 34.560 | R$ 12.960 | **R$ 21.600** |
-| **Total IRPJ + CSLL/ano** | **R$ 130.560** | **R$ 36.960** | **R$ 93.600** |
+| **Total IRPJ + CSLL/ano** | **R$ 106.560** | **R$ 27.360** | **R$ 79.200** |
 
 > **Atenção:** PIS/COFINS (cumulativos, 3,65%) **não mudam** — incidem sobre a receita bruta integral.
-> **Economia total federal (IRPJ+CSLL): ~R$ 93.600/ano = 71,7% de redução.**
+> *O adicional de 10% do IRPJ incide somente sobre a parcela da base trimestral que excede R$ 60 mil (Lei 9.430/96, art. 3º).
+> **Economia total federal (IRPJ+CSLL): ~R$ 79.200/ano = 74,3% de redução sobre IRPJ+CSLL neste exemplo.**
 
 ### E se a clínica fatura R$ 200 mil/mês?
 
 | Faturamento mensal | IRPJ+CSLL sem equiparação | IRPJ+CSLL com equiparação | Economia/ano |
 |-------------------|--------------------------|---------------------------|--------------|
-| R$ 100.000 | R$ 130.560 | R$ 36.960 | **R$ 93.600** |
-| R$ 200.000 | R$ 261.120 | R$ 73.920 | **R$ 187.200** |
-| R$ 300.000 | R$ 391.680 | R$ 110.880 | **R$ 280.800** |
+| R$ 100.000 | R$ 106.560 | R$ 27.360 | **R$ 79.200** |
+| R$ 200.000 | R$ 237.120 | R$ 54.720 | **R$ 182.400** |
+| R$ 300.000 | R$ 367.680 | R$ 86.880 | **R$ 280.800** |
 
 ---
 
