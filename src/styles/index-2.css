@@ -3531,3 +3531,20 @@
 @media (max-width: 640px) {
   .jmf-path-local-note { align-items: flex-start; flex-direction: column; text-align: left; }
 }
+
+/* Hallmark polish (2026-12-11): solid surfaces, no gradient text, no tracked caps */
+body .jmf-hero-p2, body .jmf-ia-sec { background: #0B1220; }
+body .jmf-hero-p2-grad { background: none; -webkit-text-fill-color: #67E8F9; color: #67E8F9; animation: none; font-style: normal; }
+body .jmf-calc-title-grad { background: none; -webkit-text-fill-color: #0B1220; color: #0B1220; animation: none; font-style: normal; }
+body .jmf-h2-grad { background: none; -webkit-text-fill-color: #0891b2; color: #0891b2; animation: none; }
+body .jmf-calc-icon { background: rgba(6,182,212,0.10); }
+body .jmf-eyebrow { font-family: inherit; font-size: 0.95rem; letter-spacing: normal; text-transform: none; }
+body .jmf-eyebrow::before { display: none; }
+body .jmf-hd-header, body .jmf-hd-stat .lbl, body .jmf-hd-prog-row, body .jmf-hd-logs,
+body .jmf-cred-label { text-transform: none; letter-spacing: normal; }
+body .jmf-hd-glow { display: none; }
+body .blur-3xl { display: none; }
+body .jmf-calc-card:hover, body .jmf-sol-card:hover, body .jmf-tool-card:hover,
+body .jmf-tech-card:hover, body .jmf-rev-card:hover, body .jmf-local-card:hover,
+body .jmf-dif-card:hover { transform: none; }
+body h1, body h2 { text-wrap: balance; }

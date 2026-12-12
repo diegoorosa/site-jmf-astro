@@ -348,3 +348,23 @@ details.faq-item .faq-body, details.accordion-item .accordion-body, details.acco
   margin-top: auto;
 }
 .btn-servico:hover { gap: 0.6rem; color: theme(--color-azul-hover); }
+
+/* Hallmark polish (2026-12-11): visible without JS, solid chrome, focus + motion */
+html, body { overflow-x: clip; }
+body [data-reveal] { opacity: 1; transform: none; }
+html.js body [data-reveal] { opacity: 0; transform: translateY(20px); }
+html.js body [data-reveal].is-visible { opacity: 1; transform: none; }
+body .jmf-foot { background: #020617; }
+body .jmf-cta { background: #0891b2; }
+body .dd-head, body .jmf-foot-selo, body .jmf-foot-crc,
+body .jmf-foot-col h5 { text-transform: none; letter-spacing: normal; }
+body .jmf-drawer-overlay { backdrop-filter: none; }
+body .logo-item img, body .card-servico { transition-property: transform, opacity, box-shadow, border-color; }
+body :focus-visible { outline: 2px solid #06B6D4; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  body *, body *::before, body *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

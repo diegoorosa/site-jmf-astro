@@ -120,8 +120,7 @@ const pageDesc = "Contabilidade em Blumenau: 35+ anos de mercado e +150 avaliaç
   schema={schema}
   speakable={false}
 >
-  <slot name="head">
-  </slot>
+  <slot name="head"><script is:inline>document.documentElement.classList.add('js');</script></slot>
 
   <!-- EXIT POPUP -->
   <div
@@ -150,7 +149,7 @@ const pageDesc = "Contabilidade em Blumenau: 35+ anos de mercado e +150 avaliaç
       x-transition:enter-end="opacity-100 scale-100 translate-y-0"
       class="jmf-exit-card relative w-full max-w-md overflow-hidden rounded-2xl bg-[#0a1628] shadow-[0_20px_80px_-20px_rgba(6,182,212,0.45)] ring-1 ring-cyan-400/20"
     >
-      <svg class="absolute inset-0 w-full h-full opacity-[0.10] pointer-events-none" preserveAspectRatio="none">
+      <svg aria-hidden="true" class="absolute inset-0 w-full h-full opacity-[0.10] pointer-events-none" preserveAspectRatio="none">
         <line x1="22%" y1="0" x2="22%" y2="100%" stroke="#67E8F9" stroke-width="1" />
         <line x1="78%" y1="0" x2="78%" y2="100%" stroke="#67E8F9" stroke-width="1" />
         <line x1="0" y1="40%" x2="100%" y2="40%" stroke="#67E8F9" stroke-width="1" />
@@ -211,7 +210,7 @@ const pageDesc = "Contabilidade em Blumenau: 35+ anos de mercado e +150 avaliaç
 
   <!-- HERO P2 -->
   <section class="jmf-hero-p2">
-    <svg class="jmf-hero-grid" preserveAspectRatio="none">
+    <svg aria-hidden="true" class="jmf-hero-grid" preserveAspectRatio="none">
       <line x1="8%" y1="0" x2="8%" y2="100%" stroke="#67E8F9" stroke-width="1" opacity="0.25"/>
       <line x1="8%" y1="22%" x2="100%" y2="22%" stroke="#67E8F9" stroke-width="1" opacity="0.25"/>
       <line x1="34%" y1="0" x2="34%" y2="60%" stroke="#67E8F9" stroke-width="1" opacity="0.25"/>
@@ -222,7 +221,7 @@ const pageDesc = "Contabilidade em Blumenau: 35+ anos de mercado e +150 avaliaç
 
     <div class="jmf-hero-p2-grid">
       <div class="jmf-hero-p2-copy" data-reveal>
-        <span class="jmf-eyebrow">Contabilidade para Pequenas e Médias Empresas · Desde 1989</span>
+        <span class="jmf-eyebrow">Contabilidade para pequenas e médias empresas, desde 1989</span>
         <h1 class="jmf-hero-p2-title">
           A solidez de quase 4 décadas.<br/>
           <span class="jmf-hero-p2-grad">A agilidade da contabilidade moderna.</span>
@@ -232,7 +231,7 @@ const pageDesc = "Contabilidade em Blumenau: 35+ anos de mercado e +150 avaliaç
         </p>
         <div class="jmf-hero-p2-actions">
           <a href={WA} target="_blank" rel="noopener" class="jmf-p2-cbtn jmf-p2-cbtn-cyan jmf-ring">
-            <svg class="jmf-p2-wa-ico" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 00-3.48-8.413z"/></svg>
+            <svg aria-hidden="true" class="jmf-p2-wa-ico" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.82 11.82 0 00-3.48-8.413z"/></svg>
             Entender meu cenário
           </a>
           <a href="https://simulador.jmfcontabilidade.com.br/" target="_blank" rel="noopener" class="jmf-p2-cbtn jmf-p2-cbtn-ghost">
@@ -251,7 +250,7 @@ const pageDesc = "Contabilidade em Blumenau: 35+ anos de mercado e +150 avaliaç
         <div class="jmf-hd-frame">
           <div class="jmf-hd-glow"></div>
           <div class="jmf-hd-header">
-            <span><span class="dot"></span>JMF · Painel do cliente</span>
+            <span>Painel do cliente (exemplo ilustrativo)</span>
             <span class="jmf-hd-status"><span class="dt" data-hd-clock>09:42:18</span></span>
           </div>
           <div class="jmf-hd-stats">
@@ -292,7 +291,7 @@ const pageDesc = "Contabilidade em Blumenau: 35+ anos de mercado e +150 avaliaç
               <div class="jmf-hd-bar" style="--h:33%"></div>
             </div>
             <div class="jmf-hd-beam"></div>
-            <svg class="jmf-hd-line" viewBox="0 0 320 80" preserveAspectRatio="none">
+            <svg aria-hidden="true" class="jmf-hd-line" viewBox="0 0 320 80" preserveAspectRatio="none">
               <polyline class="jmf-hd-line-path" points="0,60 26,52 52,56 78,38 104,42 130,28 156,32 182,18 208,24 234,10 260,16 286,8 320,12"/>
               <circle class="jmf-hd-line-dot" cx="320" cy="12" r="3"/>
             </svg>
@@ -334,19 +333,19 @@ const pageDesc = "Contabilidade em Blumenau: 35+ anos de mercado e +150 avaliaç
     <div class="jmf-container">
       <div class="jmf-cred-grid">
         <div class="jmf-cred-item" data-count-up>
-          <span class="jmf-cred-num"><span class="num" data-to="35">0</span>+</span>
+          <span class="jmf-cred-num"><span class="num" data-to="35">35</span>+</span>
           <span class="jmf-cred-label">Anos de mercado</span>
         </div>
         <div class="jmf-cred-item" data-count-up>
-          <span class="jmf-cred-num">+<span class="num" data-to="150">0</span></span>
+          <span class="jmf-cred-num">+<span class="num" data-to="150">150</span></span>
           <span class="jmf-cred-label">Avaliações 5.0 no Google</span>
         </div>
         <div class="jmf-cred-item" data-count-up>
-          <span class="jmf-cred-num">+<span class="num" data-to="8">0</span></span>
+          <span class="jmf-cred-num">+<span class="num" data-to="8">8</span></span>
           <span class="jmf-cred-label">Cidades atendidas</span>
         </div>
         <div class="jmf-cred-item" data-count-up>
-          <span class="jmf-cred-num"><span class="num" data-to="100">0</span>%</span>
+          <span class="jmf-cred-num"><span class="num" data-to="100">100</span>%</span>
           <span class="jmf-cred-label">Documentos com criptografia</span>
         </div>
       </div>
@@ -357,7 +356,6 @@ const pageDesc = "Contabilidade em Blumenau: 35+ anos de mercado e +150 avaliaç
   <section class="jmf-path-sec" id="por-onde-comecar">
     <div class="jmf-path-inner">
       <div class="jmf-path-head">
-        <span class="jmf-eyebrow-paper on-light">Por onde começar</span>
         <h2 class="jmf-path-title">Qual é o seu próximo passo?</h2>
         <p class="jmf-path-lead">Comece pelo momento em que sua empresa está. Clique no seu cenário para iniciar uma conversa direta no WhatsApp:</p>
       </div>
@@ -413,7 +411,6 @@ const pageDesc = "Contabilidade em Blumenau: 35+ anos de mercado e +150 avaliaç
     <div class="jmf-sol-grid-bg" aria-hidden="true"></div>
     <div class="jmf-sol-inner">
       <div class="jmf-sol-head">
-        <span class="jmf-eyebrow-paper on-light">Nossas Soluções</span>
         <h2 class="jmf-sol-title">
           Tudo que sua empresa precisa,
           <span class="jmf-sol-title-grad">em um só lugar</span>
@@ -467,7 +464,6 @@ const pageDesc = "Contabilidade em Blumenau: 35+ anos de mercado e +150 avaliaç
     <div class="jmf-func-bg" aria-hidden="true"></div>
     <div class="jmf-func-inner">
       <div class="jmf-func-head">
-        <span class="jmf-eyebrow-paper">Como Funciona</span>
         <h2 class="jmf-func-title">
           Rotina mensal com
           <span class="jmf-func-title-grad">previsibilidade</span>
@@ -530,7 +526,6 @@ const pageDesc = "Contabilidade em Blumenau: 35+ anos de mercado e +150 avaliaç
     <div class="jmf-tools-bg" aria-hidden="true"></div>
     <div class="jmf-tools-inner">
       <div class="jmf-tools-head">
-        <span class="jmf-eyebrow-paper on-light">Ferramentas Gratuitas</span>
         <h2 class="jmf-tools-title">
           Calcule, simule e decida
           <span class="jmf-tools-title-grad">com clareza</span>
@@ -585,7 +580,7 @@ const pageDesc = "Contabilidade em Blumenau: 35+ anos de mercado e +150 avaliaç
   <!-- SIMULADOR IA P2 -->
   <section class="jmf-ia-sec" id="simulador-ia">
     <div class="jmf-ia-wave">
-      <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
+      <svg aria-hidden="true" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
         <path class="wave-path" d="M0,150 Q50,100 100,150 T200,150 T300,150 T400,150"/>
         <path class="wave-path" d="M0,180 Q60,110 120,180 T240,180 T360,180 T400,180"/>
         <path class="wave-path" d="M0,120 Q40,160 80,120 T160,120 T240,120 T320,120 T400,120"/>
@@ -626,8 +621,8 @@ const pageDesc = "Contabilidade em Blumenau: 35+ anos de mercado e +150 avaliaç
               </div>
             </div>
             <div class="jmf-sim-spark">
-              <div class="jmf-sim-spark-head"><span>Economia projetada</span><span class="up">+R$ 17.040/ano ↗</span></div>
-              <svg viewBox="0 0 320 60" preserveAspectRatio="none" class="sparkline"><polyline points="0,48 40,42 80,46 120,32 160,30 200,18 240,22 280,8 320,4"/></svg>
+              <div class="jmf-sim-spark-head"><span>Economia projetada (exemplo)</span><span class="up">+R$ 17.040/ano</span></div>
+              <svg aria-hidden="true" viewBox="0 0 320 60" preserveAspectRatio="none" class="sparkline"><polyline points="0,48 40,42 80,46 120,32 160,30 200,18 240,22 280,8 320,4"/></svg>
             </div>
             <div class="jmf-ia-panel-foot">
               <div class="jmf-ia-chip"><i class="bi bi-graph-up"></i>3 cenários</div>
@@ -638,7 +633,6 @@ const pageDesc = "Contabilidade em Blumenau: 35+ anos de mercado e +150 avaliaç
           <div class="jmf-ia-tag"><span class="jmf-ia-dot"></span>IA ativa · análise em tempo real</div>
         </div>
         <div class="jmf-ia-grid-right">
-          <span class="jmf-eyebrow-paper">Simulador gratuito</span>
           <h2 class="jmf-ia-title">
             Não comece no
             <span class="jmf-ia-title-grad">escuro</span>
@@ -648,7 +642,7 @@ const pageDesc = "Contabilidade em Blumenau: 35+ anos de mercado e +150 avaliaç
           </p>
           <div class="jmf-ia-cta">
             <a href="https://simulador.jmfcontabilidade.com.br/" target="_blank" rel="noopener" class="jmf-p2-cbtn jmf-p2-cbtn-cyan jmf-ring" style="animation:jmfGlowPulse 3.5s ease-in-out infinite;">
-              Simular meu cenário <span class="arrow">→</span>
+              Simular meu cenário
             </a>
           </div>
           <p class="jmf-ia-note"><i class="bi bi-info-circle"></i> Resultado orientativo: a análise depende dos dados informados e deve ser validada por um profissional.</p>
@@ -662,7 +656,6 @@ const pageDesc = "Contabilidade em Blumenau: 35+ anos de mercado e +150 avaliaç
     <div class="jmf-rev-bg" aria-hidden="true"></div>
     <div class="jmf-rev-inner">
       <div class="jmf-rev-head">
-        <span class="jmf-eyebrow-paper on-light">Clientes</span>
         <h2 class="jmf-rev-title">
           <span class="jmf-rev-title-grad">+150 avaliações</span> — nota 5.0 no Google
         </h2>
@@ -763,7 +756,6 @@ const pageDesc = "Contabilidade em Blumenau: 35+ anos de mercado e +150 avaliaç
     <div class="jmf-par-bg" aria-hidden="true"></div>
     <div class="jmf-par-inner">
       <div class="jmf-par-head">
-        <span class="jmf-eyebrow-paper">Parceiros</span>
         <h2 class="jmf-par-title">
           Quem confia na
           <span class="jmf-par-title-grad">JMF Contabilidade</span>
@@ -782,7 +774,6 @@ const pageDesc = "Contabilidade em Blumenau: 35+ anos de mercado e +150 avaliaç
     <div class="jmf-tech-bg" aria-hidden="true"></div>
     <div class="jmf-tech-inner">
       <div class="jmf-tech-head">
-        <span class="jmf-eyebrow-paper on-light">Tecnologia</span>
         <h2 class="jmf-tech-title">
           Stack que roda a
           <span class="jmf-tech-title-grad">JMF Contabilidade</span>
@@ -840,7 +831,6 @@ const pageDesc = "Contabilidade em Blumenau: 35+ anos de mercado e +150 avaliaç
     <div class="jmf-dif-grid-lines" aria-hidden="true"></div>
     <div class="jmf-dif-inner">
       <div class="jmf-dif-head">
-        <span class="jmf-eyebrow-paper on-dark">Tecnologia</span>
         <h2 class="jmf-dif-title">
           Uma contabilidade
           <span class="jmf-dif-title-grad">inteligente</span>
@@ -880,7 +870,6 @@ const pageDesc = "Contabilidade em Blumenau: 35+ anos de mercado e +150 avaliaç
     <div class="jmf-faq-bg" aria-hidden="true"></div>
     <div class="jmf-faq-inner">
       <div class="jmf-faq-head">
-        <span class="jmf-eyebrow-paper on-light">Dúvidas Frequentes</span>
         <h2 class="jmf-faq-title">
           Respondemos
           <span class="jmf-faq-title-grad">suas perguntas</span>
@@ -979,7 +968,6 @@ const pageDesc = "Contabilidade em Blumenau: 35+ anos de mercado e +150 avaliaç
     <div class="jmf-cta-grid" aria-hidden="true"></div>
     <div class="jmf-cta-beam" aria-hidden="true"></div>
     <div class="jmf-cta-inner">
-      <span class="jmf-eyebrow-paper on-dark">Vamos conversar</span>
       <h2 class="jmf-cta-title">
         Vamos construir uma
         <span class="jmf-cta-title-grad">parceria de verdade</span>
@@ -1046,7 +1034,6 @@ const pageDesc = "Contabilidade em Blumenau: 35+ anos de mercado e +150 avaliaç
     <div class="jmf-container" style="position:relative;z-index:1;">
       <div class="jmf-form-grid">
         <div class="jmf-form-copy" data-reveal>
-          <span class="jmf-eyebrow-paper on-light">Contato</span>
           <h2>Vamos conversar<br><span class="jmf-h2-grad">sem compromisso</span></h2>
           <p class="jmf-form-lead">Preencha o formulário e um especialista da JMF entra em contato em até 24h úteis. Sem custo, sem obrigação — só uma conversa para entender sua situação e propor o melhor caminho.</p>
           <ul class="jmf-form-meta">
