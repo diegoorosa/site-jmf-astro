@@ -16,6 +16,8 @@ export default defineConfig({
   build: { inlineStylesheets: 'always' },
   integrations: [
     sitemap({
+      // Prévia de design fora do sitemap
+      filter: (page) => !page.includes('/index2'),
       // lastmod global (build time)
       lastmod: new Date(),
       // REMOVIDO: changefreq e priority são tags depreciadas pelo Google
