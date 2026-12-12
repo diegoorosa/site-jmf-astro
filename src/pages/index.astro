@@ -341,7 +341,7 @@ const pageDesc = "Contabilidade em Blumenau: 35+ anos de mercado e +150 avaliaç
           <span class="jmf-cred-label">Avaliações 5.0 no Google</span>
         </div>
         <div class="jmf-cred-item" data-count-up>
-          <span class="jmf-cred-num">+<span class="num" data-to="8">8</span></span>
+          <span class="jmf-cred-num">+<span class="num" data-to="10">10</span></span>
           <span class="jmf-cred-label">Cidades atendidas</span>
         </div>
         <div class="jmf-cred-item" data-count-up>
@@ -667,7 +667,7 @@ const pageDesc = "Contabilidade em Blumenau: 35+ anos de mercado e +150 avaliaç
         <div class="jmf-rev-col">
           <div class="jmf-rev-mask">
             <div class="jmf-rev-track jmf-rev-up">
-              {[0,1].map(() => (
+              {[0,1].map((dup) => (
                 <>
                   {[
                     { name: "Bruno Schmitt", text: "Contabilidade de confiança e atendimento personalizado. Sempre indico!" },
@@ -680,7 +680,7 @@ const pageDesc = "Contabilidade em Blumenau: 35+ anos de mercado e +150 avaliaç
                     { name: "Alessandra Dettmer", text: "Recomendo. Declaração do imposto de renda rápida e eficaz, tirando todas as minhas dúvidas." },
                     { name: "Anzolin Anzolin", text: "Achei o trabalho deles impecável, me ajudaram demais. Super recomendo — agilidade no processo e atenção comigo. Top!" },
                   ].map(t => (
-                    <article class="jmf-rev-card">
+                    <article class="jmf-rev-card" aria-hidden={dup === 1 ? "true" : undefined}>
                       <header class="jmf-rev-card-top">
                         <span class="jmf-rev-card-stars">★★★★★</span>
                         <span class="jmf-rev-card-google"><i class="bi bi-google"></i> Google</span>
@@ -702,7 +702,7 @@ const pageDesc = "Contabilidade em Blumenau: 35+ anos de mercado e +150 avaliaç
         <div class="jmf-rev-col jmf-rev-col-second">
           <div class="jmf-rev-mask">
             <div class="jmf-rev-track jmf-rev-down">
-              {[0,1].map(() => (
+              {[0,1].map((dup) => (
                 <>
                   {[
                     { name: "Aline Baia", text: "Atendimento excelente." },
@@ -714,7 +714,7 @@ const pageDesc = "Contabilidade em Blumenau: 35+ anos de mercado e +150 avaliaç
                     { name: "Adriana Stapait", text: "Fiquei muito satisfeita com os serviços na JMF. Quem sempre me atende é o Diego — excelente profissional, eficaz, à disposição quando necessário, simpático e tira todas as minhas dúvidas com muita atenção." },
                     { name: "Connie Faria", text: "Eu uso os serviços deles desde 2022 e estou muito satisfeita. São muito educados e profissionais brilhantes. Recomendo muito!!" },
                   ].map(t => (
-                    <article class="jmf-rev-card">
+                    <article class="jmf-rev-card" aria-hidden={dup === 1 ? "true" : undefined}>
                       <header class="jmf-rev-card-top">
                         <span class="jmf-rev-card-stars">★★★★★</span>
                         <span class="jmf-rev-card-google"><i class="bi bi-google"></i> Google</span>
